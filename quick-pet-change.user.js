@@ -14,6 +14,8 @@
 // @match        *://*.neopets.com/halloween/wheel*
 // @match        *://*.neopets.com/prehistoric/monotony*
 // @match        *://*.neopets.com/premium/wheel*
+// @updateURL	 https://raw.githubusercontent.com/nonhic/neopets-basic-userscripts/refs/heads/main/quick-pet-change.user.js
+// @downloadURL	 https://raw.githubusercontent.com/nonhic/neopets-basic-userscripts/refs/heads/main/quick-pet-change.user.js
 // @icon         https://images.neopets.com/themes/h5/basic/images/prizepass-icon.png
 // @grant        none
 // ==/UserScript==
@@ -35,7 +37,7 @@
         window.wheelSoundStatus = 0;
 		document.querySelector("#wheelSoundControl").classList.add("wheelSound-off");
     }
-	const targetButton = document.querySelector("form:has(INPUT[value='Reel In Your Line']), button#wheelButtonSpin");//, button.button-default__2020.button-yellow__2020.btn-single__2020
+	const targetButton = document.querySelector("form:has(INPUT[value='Reel In Your Line']), button#wheelButtonSpin");
 	if (targetButton) {
 		const qrURL = "https://www.neopets.com/quickref.phtml";
 		const curPet = document.querySelector("a.profile-dropdown-link").textContent;
