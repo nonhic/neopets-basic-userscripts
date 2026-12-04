@@ -9,8 +9,6 @@
 // @match        *://*.neopets.com/pirates/academy.phtml*
 // @match        *://*.neopets.com/island/fight_training.phtml*
 // @icon         https://images.neopets.com/themes/h5/basic/images/prizepass-icon.png
-// @updateURL	 https://github.com/nonhic/neopets-basic-userscripts/raw/refs/heads/main/training-quick-course.user.js
-// @downloadURL	 https://github.com/nonhic/neopets-basic-userscripts/raw/refs/heads/main/training-quick-course.user.js
 // @grant		 GM.setValue
 // @grant		 GM.getValue
 // ==/UserScript==
