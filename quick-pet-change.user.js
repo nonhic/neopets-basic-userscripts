@@ -14,8 +14,6 @@
 // @match        *://*.neopets.com/halloween/wheel*
 // @match        *://*.neopets.com/prehistoric/monotony*
 // @match        *://*.neopets.com/premium/wheel*
-// @updateURL	 https://raw.githubusercontent.com/nonhic/neopets-basic-userscripts/refs/heads/main/quick-pet-change.user.js
-// @downloadURL	 https://raw.githubusercontent.com/nonhic/neopets-basic-userscripts/refs/heads/main/quick-pet-change.user.js
 // @icon         https://images.neopets.com/themes/h5/basic/images/prizepass-icon.png
 // @grant        none
 // ==/UserScript==
